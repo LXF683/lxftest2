@@ -66,7 +66,7 @@
             <div class="chinese-corner bottom-left"></div>
             <div class="chinese-corner bottom-right"></div>
             <div class="stat-icon icon-approved">
-              <el-icon :size="24"><CheckCircle /></el-icon>
+              <el-icon :size="24"><CircleCheck /></el-icon>
             </div>
             <div class="stat-content">
               <div class="stat-value count-up">{{ approvedCount }}</div>
@@ -81,7 +81,7 @@
             <div class="chinese-corner bottom-left"></div>
             <div class="chinese-corner bottom-right"></div>
             <div class="stat-icon icon-rejected">
-              <el-icon :size="24"><XCircle /></el-icon>
+              <el-icon :size="24"><CircleClose /></el-icon>
             </div>
             <div class="stat-content">
               <div class="stat-value count-up">{{ rejectedCount }}</div>
@@ -96,7 +96,7 @@
             <div class="chinese-corner bottom-left"></div>
             <div class="chinese-corner bottom-right"></div>
             <div class="stat-icon icon-total">
-              <el-icon :size="24"><BarChart /></el-icon>
+              <el-icon :size="24"><Histogram /></el-icon>
             </div>
             <div class="stat-content">
               <div class="stat-value count-up">{{ totalActivities }}</div>
@@ -154,7 +154,7 @@
                   </template>
                 </el-popconfirm>
                 <el-button type="danger" link size="small" class="action-btn reject-btn" @click="openRejectDialog(row)">
-                  <el-icon class="btn-icon"><X /></el-icon>
+                  <el-icon class="btn-icon"><Close /></el-icon>
                   驳回
                 </el-button>
               </template>
@@ -200,7 +200,7 @@
               查询
             </el-button>
             <el-button class="reset-btn" @click="handleReset">
-              <el-icon><RefreshCw /></el-icon>
+              <el-icon><Refresh /></el-icon>
               重置
             </el-button>
           </div>
@@ -262,7 +262,7 @@
                   编辑
                 </el-button>
                 <el-button type="danger" link size="small" class="action-btn delete-btn" @click="handleDelete(row)">
-                  <el-icon class="btn-icon"><Trash2 /></el-icon>
+                  <el-icon class="btn-icon"><DeleteFilled /></el-icon>
                   删除
                 </el-button>
               </template>
@@ -483,14 +483,14 @@ import {
   Delete,
   SwitchButton,
   Clock,
-  CheckCircle,
-  XCircle,
-  BarChart,
+  CircleCheck,
+  CircleClose,
+  Histogram,
   Check,
-  X,
+  Close,
   EditPen,
-  Trash2,
-  RefreshCw
+  DeleteFilled,
+  Refresh
 } from '@element-plus/icons-vue'
 
 const router = useRouter()
